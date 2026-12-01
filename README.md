@@ -33,5 +33,6 @@ END TO END DASHBOARD PROJECT IN EXCEL
 
 
 # Dashboard
+HOSPITAL EMERGENCY ROOM
 
 <img width="1224" height="533" alt="image" src="https://github.com/user-attachments/assets/08bd9287-e77a-4242-a2d7-eeaa37428b34" />
