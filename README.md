@@ -11,6 +11,7 @@ I recently worked on Hospital Emergency Analysis project where I analyze patient
 To analyze hospital emergency room data, identify key trends, and present important insights through an interactive dashboard.
 
 # Project Problem
+The main problem of the project is how to find patient room and their bed no. find and reached right medicine.
 
 # 🔑Key insights
 • Total Number of Patients
