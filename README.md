@@ -30,8 +30,6 @@ To analyze hospital emergency room data, identify key trends, and present import
 • Department-wise Patient Referrals
 
 
-# What is main problem of this project.
-I recently learn this project and find important problem and solve them according to yhe patient.
 
 # Dashboard:
 <img width="1224" height="533" alt="image" src="https://github.com/user-attachments/assets/08bd9287-e77a-4242-a2d7-eeaa37428b34" />
