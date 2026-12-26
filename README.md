@@ -11,7 +11,6 @@ I recently worked on Hospital Emergency Analysis project where I analyze patient
 To analyze hospital emergency room data, identify key trends, and present important insights through an interactive dashboard.
 
 
-# Conclusion:
 
 # 🔑Key insights
 • Total Number of Patients
@@ -31,6 +30,6 @@ To analyze hospital emergency room data, identify key trends, and present import
 • Department-wise Patient Referrals
 
 
-
+</ center "dashboard"/>
 # Dashboard:
 <img width="1224" height="533" alt="image" src="https://github.com/user-attachments/assets/08bd9287-e77a-4242-a2d7-eeaa37428b34" />
